@@ -3,7 +3,7 @@ import { Music, Calendar, ExternalLink } from "lucide-react";
 import { assetUrl } from "@/lib/assetUrl";
 import { Reveal } from "@/components/Reveal";
 import coverArt from "@/assets/no-safer-place-cover.png.asset.json";
-import bookCover from "@/assets/as-seen-in-the-spirit-cover.png.asset.json";
+import bookCover from "@/assets/there-are-angels-amongst-us-cover.png.asset.json";
 import authorPortrait from "@/assets/author-portrait.jpeg.asset.json";
 import imgCoverDisplay from "@/assets/listening-party-cover-display.jpg.asset.json";
 import imgGuests from "@/assets/listening-party-guests.jpg.asset.json";
@@ -38,20 +38,34 @@ const NewReleases = () => {
               </Reveal>
               <Reveal delay={120}>
                 <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.08] text-earthy-dark mb-6">
-                  As Seen <span className="italic font-normal text-clay">in the</span> Spirit
+                  There Are Angels Amongst Us
                 </h1>
               </Reveal>
               <Reveal delay={240}>
-                <p className="text-justify text-muted-foreground text-lg leading-relaxed max-w-xl mx-auto md:mx-0 mb-8">
-                  "As Seen in the Spirit" is a poetic retelling of Scripture that uses imagery
-                  and reflection to reveal the humanity within biblical stories. It invites
-                  readers to see familiar passages differently, notice the emotions and
-                  experiences within them, and encounter the Word in a deeper, more personal way.
-                </p>
+                <div className="text-justify text-muted-foreground text-lg leading-relaxed max-w-xl mx-auto md:mx-0 mb-8 space-y-4">
+                  <p>Some seasons ask more of you than you feel you have.</p>
+                  <p>
+                    There Are Angels Amongst Us is an invitation to look beyond the ordinary and
+                    recognise God in everyday life: in the pit and the wilderness, at the brook
+                    and the wedding feast, in the voice that tells you to rest, and in the person
+                    who carries your cross for a while.
+                  </p>
+                  <p>
+                    Through the stories of those who stood before God afraid, unqualified and
+                    unsure, you'll find a God who does not wait for you to be ready. He meets you there.
+                  </p>
+                  <p>Open the first page. Faith sees what others cannot.</p>
+                </div>
               </Reveal>
               <Reveal delay={360}>
-                <p className="text-xs uppercase tracking-[0.25em] text-earthy/70 mb-8">
+                <p className="text-xs uppercase tracking-[0.25em] text-earthy/70 mb-4">
                   by Jesunimofe Henry-Adelegan
+                </p>
+              </Reveal>
+              <Reveal delay={420}>
+                <p className="flex items-center justify-center md:justify-start gap-2 text-sm text-earthy/80 mb-8">
+                  <Calendar size={16} />
+                  Official release — January 23, 2027
                 </p>
               </Reveal>
               <Reveal delay={480}>
@@ -70,7 +84,7 @@ const NewReleases = () => {
               <div className="animate-float">
                 <img
                   src={assetUrl(bookCover)}
-                  alt="As Seen in the Spirit book cover"
+                  alt="There Are Angels Amongst Us book cover"
                   className="w-full max-w-[260px] md:max-w-sm rounded-md shadow-2xl shadow-black/30"
                 />
               </div>
@@ -112,7 +126,7 @@ const NewReleases = () => {
                   political, and Christian themes through her writing. She has contributed to
                   the advancement of Christian knowledge through her blog, The King's Writer,
                   where she shares reflections and insights on faith and the Christian experience.
-                  With the publication of As Seen in the Spirit, Jesunimofe formally steps into
+                  With the publication of There Are Angels Amongst Us, Jesunimofe formally steps into
                   the literary world as an author, bringing together her passion for faith,
                   storytelling, and the written word.
                 </p>
