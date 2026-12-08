@@ -69,15 +69,44 @@ const NewReleases = () => {
                 </p>
               </Reveal>
               <Reveal delay={480}>
-                <a
-                  href="https://selar.com/8290030719"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-md font-medium transition-all duration-300 hover:bg-primary/90 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-primary/20"
-                >
-                  Get your copy
-                  <ExternalLink size={16} />
-                </a>
+                <div className="flex flex-wrap items-center justify-center md:justify-start gap-3">
+                  <a
+                    href="https://selar.com/8290030719"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-md font-medium transition-all duration-300 hover:bg-primary/90 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-primary/20"
+                  >
+                    Get your copy
+                    <ExternalLink size={16} />
+                  </a>
+                  <a
+                    href="https://selar.com/926642l275"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-md font-medium transition-all duration-300 hover:bg-primary/90 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-primary/20"
+                  >
+                    Buy physical book
+                    <ExternalLink size={16} />
+                  </a>
+                  <a
+                    href="https://selar.com/6v79o171i3"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-md font-medium transition-all duration-300 hover:bg-primary/90 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-primary/20"
+                  >
+                    Get the soft copy
+                    <ExternalLink size={16} />
+                  </a>
+                  <a
+                    href="https://meet.google.com/zzs-kpbg-sap"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 border border-primary text-primary px-6 py-3 rounded-md font-medium transition-all duration-300 hover:bg-primary/10 hover:-translate-y-0.5"
+                  >
+                    RSVP for the online launch
+                    <ExternalLink size={16} />
+                  </a>
+                </div>
               </Reveal>
             </div>
             <Reveal delay={300} variant="scale" className="order-1 md:order-2 flex justify-center">
